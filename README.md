@@ -313,19 +313,6 @@ Yes — they use the same encrypted vault format and data directory.
 
 ---
 
-## 🛠️ Build from source
-
-Requires the Rust toolchain.
-
-```sh
-git clone https://github.com/odrium-dev/odrium-wallet-cli
-cd odrium-wallet-cli
-cargo build --release -p odrium-cli
-# binary at target/release/odrium
-```
-
----
-
 <div align="center">
 <sub><a href="https://odrium.com">odrium.com</a></sub>
 </div>
